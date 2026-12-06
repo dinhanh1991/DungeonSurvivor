@@ -6,8 +6,10 @@ public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private float moveSpeed = 5f;
     private CharacterController characterController;
+    [SerializeField] private float gravity = -9.81f;
+    private float verticalVelocity;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-   void Start()
+    void Start()
     {
         characterController = GetComponent<CharacterController>();
     }
