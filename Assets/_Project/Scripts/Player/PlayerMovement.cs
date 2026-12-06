@@ -27,6 +27,6 @@ public class PlayerMovement : MonoBehaviour
         if (kb.wKey.isPressed || kb.upArrowKey.isPressed) vertical += 1f;
 
         Vector3 direction = new Vector3(horizontal, 0f, vertical).normalized;
-        transform.position += direction * moveSpeed * Time.deltaTime;
+        characterController.Move(direction * moveSpeed * Time.deltaTime);
     }
 }
