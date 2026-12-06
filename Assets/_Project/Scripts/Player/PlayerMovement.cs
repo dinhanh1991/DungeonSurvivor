@@ -7,10 +7,10 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float moveSpeed = 5f;
     private CharacterController characterController;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-  /*  void Start()
+   void Start()
     {
-        
-    }*/
+        characterController = GetComponent<CharacterController>();
+    }
 
     // Update is called once per frame
     void Update()
