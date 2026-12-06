@@ -33,6 +33,7 @@ public class PlayerMovement : MonoBehaviour
         {
             verticalVelocity = -2f;
         }
+        verticalVelocity += gravity * Time.deltaTime;
         characterController.Move(direction * moveSpeed * Time.deltaTime);
     }
 }
